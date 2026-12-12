@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="icon" href="images/icon.png">
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/meals.js"></script>
+    <script src="js/script.js"></script>
+</head>
+
+<body>
+
+    <nav class="navbar bg-1 fg-2 main-nav">
+        <div class="container d-flex flex-row flex-wrap justify-content-between">
+            <div class="left-side d-flex flex-row flex-wrap align-items-center">
+                <a class="navbar-brand logo-circle" href="#">
+                    <i class="fa-solid fa-utensils fs-lg"></i>
+                </a>
+                <div class="d-flex flex-column">
+                    <h1 class="fs-lg mb-0 fw-bold">What's For Dinner</h1>
+                    <span class="fs-xs ps-1">Your daily meal inspiration</span>
+                </div>
+            </div>
+            <div class="right-side d-flex flex-row align-items-center">
+                <i class="fa-solid fa-bookmark me-6 fs-lg"></i>
+                <i class="fa-solid fa-clock-rotate-left me-6 fs-lg"></i>
+                <i class="fa-solid fa-gear me-6 fs-lg"></i>
+                <div class="d-inline-block profile-img">
+                    <img src="images/avatar-4-EAD2OaMD.avif" alt="profile">
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="home">
+        <div class="container mt-10 d-flex flex-row flex-wrap p-0 rounded-9">
+
+
+            <div class="img-container position-relative m-0 p-0">
+                <img id="meal-image" src="images/photo-1633504581786-316c8002b1b9.avif" alt="Shrimp Scampi">
+                <div class="upper position-absolute px-5 py-2">
+                    <i class="m-0 fa-solid fa-star"></i>
+                    <p id="meal-rating" class="d-inline-block m-0">4.8 </p>
+                    <span class="m-0"> (<span id="meal-reviews">356</span> reviews)</span>
+                </div>
+                <div class="down position-absolute rounded-9">
+                    <div class="inner d-flex flex-row justify-content-evenly">
+                        <div class="prop-time d-flex flex-column text-center py-6">
+                            <i class="mb-1 fs-lg fa-solid fa-clock"></i>
+                            <span>Prep Time</span>
+                            <p id="meal-prep" class="fw-bold m-0 pb-0">10 min</p>
+                        </div>
+                        <div class="cook-time d-flex flex-column text-center py-6">
+                            <i class="mb-1 fs-lg fa-solid fa-fire-burner"></i>
+                            <span>Cook Time</span>
+                            <p id="meal-cook" class="fw-bold m-0 pb-0">15 min</p>
+                        </div>
+                        <div class="serving d-flex flex-column text-center py-6">
+                            <i class="mb-1 fs-lg fa-solid fa-users"></i>
+                            <span>Servings</span>
+                            <p id="meal-servings" class="fw-bold m-0 pb-0">2 people</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="text-container py-7">
+                <div class="container ps-9 pe-9">
+
+                    <div class="inner">
+                        <div class="title-meal mb-5">
+                            <div class="mb-3">
+                                <span id="meal-type" class="type">Easy</span>
+                                <span id="meal-category" class="country">Seafood</span>
+                            </div>
+                            <div class="title w-100 d-flex flex-row justify-content-between align-items-center">
+                                <div>
+                                    <h1 id="meal-title" class="fw-bold">Shrimp Scampi</h1>
+                                    <p id="meal-desc">Garlicky shrimp in white wine butter sauce</p>
+                                </div>
+                                <div>
+                                    <div class="icons">
+                                        <span><i class="me-2 fa-solid fa-bookmark"></i></span>
+                                        <span><i class="fa-solid fa-share-nodes"></i></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <nav>
+                            <div class="nav nav-tabs" id="nav-tab2" role="tablist">
+                                <button class="nav-link active" id="nav-ingredients-tab2" data-bs-toggle="tab"
+                                    data-bs-target="#nav-ingredients2" type="button" role="tab"
+                                    aria-controls="nav-ingredients2" aria-selected="true">
+                                    <i class="fa-solid fa-list-check me-2"></i>Ingredients
+                                </button>
+                                <button class="nav-link" id="nav-instructions-tab2" data-bs-toggle="tab"
+                                    data-bs-target="#nav-instructions2" type="button" role="tab"
+                                    aria-controls="nav-instructions2" aria-selected="false">
+                                    <i class="fa-solid fa-book-open me-2"></i>Instructions
+                                </button>
+                                <button class="nav-link" id="nav-nutrition-tab2" data-bs-toggle="tab"
+                                    data-bs-target="#nav-nutrition2" type="button" role="tab"
+                                    aria-controls="nav-nutrition2" aria-selected="false">
+                                    <i class="fa-solid fa-chart-pie me-2"></i>Nutrition
+                                </button>
+                                <button class="nav-link" id="nav-chefs-tips-tab2" data-bs-toggle="tab"
+                                    data-bs-target="#nav-chefs-tips2" type="button" role="tab"
+                                    aria-controls="nav-chefs-tips2" aria-selected="false">
+                                    <i class="fa-solid fa-lightbulb me-2"></i>Chef's Tips
+                                </button>
+                            </div>
+                        </nav>
+
+
+                        <div class="tab-content" id="nav-tabContent2">
+
+
+                            <div class="tab-pane show active diff-color" id="nav-ingredients2" role="tabpanel"
+                                aria-labelledby="nav-ingredients-tab2" tabindex="0">
+                                <p><span>1</span>400g large shrimp, peeled</p>
+                                <p><span>2</span>300g linguine pasta</p>
+                                <p><span>3</span>6 cloves garlic, minced</p>
+                                <p><span>4</span>1/2 cup white wine</p>
+                                <p><span>5</span>4 tablespoons butter</p>
+                                <p><span>6</span>2 tablespoons olive oil</p>
+                                <p><span>7</span>Fresh parsley, chopped</p>
+                                <p><span>8</span>Lemon juice and zest</p>
+                            </div>
+
+
+                            <div class="tab-pane" id="nav-instructions2" role="tabpanel"
+                                aria-labelledby="nav-instructions-tab2" tabindex="0">
+                                <p class="p-instructions"><span>1</span>Cook linguine according to package directions.
+                                    Reserve 1 cup pasta water.</p>
+                                <p class="p-instructions"><span>2</span>Heat olive oil and 2 tablespoons butter in a
+                                    large pan. Add garlic and red pepper flakes, cook for 1 minute.</p>
+                                <p class="p-instructions"><span>3</span>Add shrimp, cook until pink on both sides, about
+                                    3-4 minutes. Remove and set aside.</p>
+                                <p class="p-instructions"><span>4</span>Add white wine to pan, simmer for 2 minutes. Add
+                                    remaining butter and lemon juice.</p>
+                                <p class="p-instructions"><span>5</span>Return shrimp to pan, add cooked pasta and toss.
+                                    Add pasta water if needed.</p>
+                                <p class="p-instructions"><span>6</span>Garnish with parsley, lemon zest, and serve
+                                    immediately.</p>
+                            </div>
+
+
+                            <div class="tab-pane" id="nav-nutrition2" role="tabpanel"
+                                aria-labelledby="nav-nutrition-tab2" tabindex="0">
+                                <div class="nutrition-grid">
+
+                                    <div class=" nutri-card">
+                                        <div class="nutri-info">
+                                            <div class="nutri-icon orange"><i class="fa-solid fa-fire"></i></div>
+                                            <p class="nutri-label">Calories</p>
+                                        </div>
+                                        <p id="nutri-calories" class="nutri-value">520 kcal</p>
+                                    </div>
+
+                                    <div class=" nutri-card">
+                                        <div class="nutri-info">
+                                            <div class="nutri-icon blue"><i class="fa-solid fa-dumbbell"></i></div>
+                                            <p class="nutri-label">Protein</p>
+                                        </div>
+                                        <p id="nutri-protein" class="nutri-value">36g</p>
+                                    </div>
+
+                                    <div class="nutri-card">
+                                        <div class="nutri-info">
+                                            <div class="nutri-icon yellow"><i class="fa-solid fa-wheat-awn"></i></div>
+                                            <p class="nutri-label">Carbohydrates</p>
+                                        </div>
+                                        <p id="nutri-carbs" class="nutri-value">54g</p>
+                                    </div>
+
+                                    <div class="nutri-card">
+                                        <div class="nutri-info">
+                                            <div class="nutri-icon red"><i class="fa-solid fa-droplet"></i></div>
+                                            <p class="nutri-label">Fat</p>
+                                        </div>
+                                        <p id="nutri-fat" class="nutri-value">18g</p>
+                                    </div>
+
+                                    <div class="nutri-card">
+                                        <div class="nutri-info">
+                                            <div class="nutri-icon green"><i class="fa-solid fa-seedling"></i></div>
+                                            <p class="nutri-label">Fiber</p>
+                                        </div>
+                                        <p id="nutri-fiber" class="nutri-value">3g</p>
+                                    </div>
+
+                                    <div class="nutri-card">
+                                        <div class="nutri-info">
+                                            <div class="nutri-icon pink"><i class="fa-solid fa-cube"></i></div>
+                                            <p class="nutri-label">Sodium</p>
+                                        </div>
+                                        <p id="nutri-sodium" class="nutri-value">620mg</p>
+                                    </div>
+
+                                </div>
+                            </div>
+
+
+                            <div class="tab-pane" id="nav-chefs-tips2" role="tabpanel"
+                                aria-labelledby="nav-chefs-tips-tab2" tabindex="0">
+                                <div class="tip-card">
+                                    <div class="tip-check"><i class="fa-solid fa-check"></i></div>
+                                    <p class="tip-text">Don't overcook shrimp - they cook very quickly</p>
+                                </div>
+                                <div class="tip-card">
+                                    <div class="tip-check"><i class="fa-solid fa-check"></i></div>
+                                    <p class="tip-text">Use good quality white wine for best flavor</p>
+                                </div>
+                                <div class="tip-card">
+                                    <div class="tip-check"><i class="fa-solid fa-check"></i></div>
+                                    <p class="tip-text">Toss pasta in sauce for maximum flavor absorption</p>
+                                </div>
+                                <div class="tip-card">
+                                    <div class="tip-check"><i class="fa-solid fa-check"></i></div>
+                                    <p class="tip-text">Add extra lemon for bright, fresh taste</p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="action-area">
+                        <button id="btn-try" class="btn-try" type="button">
+                            <i class="fa-solid fa-rotate me-2"></i>Try Another Recipe
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
